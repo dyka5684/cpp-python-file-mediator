@@ -1,0 +1,10 @@
+multiply 3 67
+max 5 86
+add 93 69
+max 41 4
+max 55 2
+add 73 30
+max 6 14
+multiply 1 91
+max 17 21
+multiply 81 29
